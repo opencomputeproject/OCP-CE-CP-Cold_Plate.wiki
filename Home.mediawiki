@@ -11,15 +11,16 @@
 :- [mailto:steve.mills@ocproject.net Steve Mills] (Meta)
 
 ''Cooling Environments - Project Lead''
-:- [mailto:sean.sivapalan@ocproject.net Sean Sivapalan] (Nvidia)
+:- [mailto:sean.sivapalan@ocproject.net Sean Sivapalan] (Nvidia), [mailto:john.fernandes@ocproject.net John Fernandes] (Meta), [mailto:Cosimo.pecchioli@ocproject.net Cosimo Pecchioli] (BP/Castrol)
 
-''ACS Cold Plate Sub-project Lead''
+
+''Cold Plate Sub-project Lead''
 :- [mailto:emily.clark@ocproject.net Emily Clark] (Dell)
 :- [mailto:berhanu.wondimu@ocproject.net Berhanu Wondimu] (Intel)
 
 ==Documents==
 
-ACS Cold Plate
+Cold Plate
 :- [https://docs.google.com/document/d/1ruwEiTbovlWIZ_IdQ8Ts6DOQUakurR6wWS5UfiT40Ow/edit?usp=sharing ACS Cold Plate Meeting Notes]
 :- [https://docs.google.com/document/d/109Yspz3Hpukd0t_n1JyXo6Q0DFwxQMJF_RJoeQJ_0kc/edit?usp=sharing ACS Charter]
 :- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
@@ -66,55 +67,130 @@ If you would like to get more involved in the project, please sign-up on the mai
 
 ==Regular Project Calls==
 
-===ACS Cold Plate===
+===Cold Plate===
 Every second Wednesday of the Month from 11am-12pm ET
 
 
 ===Call link===
 
-:- [https://global.gotomeeting.com/join/986673557 Link to ACS Cold Plate Workstream Calls]
-You can also dial in using your phone. 
-United States: +1 (312) 757-3121 
-Access Code: 986-673-557
+:- [https://opencompute-org.zoom.us/j/89439077808?pwd=ZGk1aHRJSTJFWXp6OEVlRzkvekI3dz09 Zoom Link to ACS Cold Plate Workstream Calls]
+:- Meeting ID: 894 3907 7808
+:- Passcode: 273150
+
+One tap mobile
+:- +13017158592,,89439077808# US (Washington DC)
+:- +13052241968,,89439077808# US
+
+Dial by your location
+:- +1 301 715 8592 US (Washington DC)
+:- +1 312 626 6799 US (Chicago)
+:- +1 929 205 6099 US (New York)
+:- +1 669 900 6833 US (San Jose)
+:- +1 253 215 8782 US (Tacoma)
+:- +1 346 248 7799 US (Houston)
+
+Find your local number: https://opencompute-org.zoom.us/u/kdxl9NR9DE
 
 ===Recordings from Past Calls===
-''ACS Kickoff Calls''
-:- [https://www.youtube.com/watch?v=GOu2p_hxYIQ&feature=youtu.be September 19th, 2018]
-:- [https://www.youtube.com/watch?v=rBqseFpSOw4&feature=youtu.be September 5th, 2018]
-:- [https://www.youtube.com/watch?v=PGGaot_wfPA&feature=youtu.be August 15th, 2018]
 
-''Cold Plate Workstream''
-:- [https://www.youtube.com/watch?v=Y8pCT_uNHQk January 12th, 2022]
-:- [https://www.youtube.com/watch?v=U5zb1haTw3k December 8th, 2021]
-:- [https://www.youtube.com/watch?v=Len6Xl4Psts October 13th, 2021]
-:- [https://www.youtube.com/watch?v=-Z2aReuQoTM August 11th, 2021]
-:- [https://www.youtube.com/watch?v=t6rnnzrt5TY July 14th, 2021]
-:- [https://www.youtube.com/watch?v=TEIWUk6GjAg June 9th, 2021]
-:- [https://www.youtube.com/watch?v=FYdQuwF1ueo May 12th, 2021]
-:- [https://www.youtube.com/watch?v=MDDfMiJ6okk April 14th, 2021]
-:- [https://www.youtube.com/watch?v=Xeb7HRuyY38 March 10th, 2021]
-:- [https://www.youtube.com/watch?v=eiKedbMX_Lo February 10th, 2021]
-:- [https://www.youtube.com/watch?v=vMRzUo_kVrY January 13th, 2021]
-:- [https://www.youtube.com/watch?v=RZS-DyoiDRo December 9th, 2020]
-:- [https://www.youtube.com/watch?v=I7BDAysyz9E October 14th, 2020]
-:- [https://www.youtube.com/watch?v=OKi-g20GpZc September 9th, 2020]
-:- [https://www.youtube.com/watch?v=bm29uEZba90 August 12th, 2020]
-:- [https://www.youtube.com/watch?v=6K_hUw0JeQc July 8th, 2020]
-:- [https://www.youtube.com/watch?v=uJ6T-o6dFhg&feature=youtu.be June 10th, 2020]
-:- [https://www.youtube.com/watch?v=f25RpTyCnsI&feature=youtu.be April 8th, 2020]
-:- [https://www.youtube.com/watch?v=w0J4zPGpZ3I&feature=youtu.be March 11th, 2020]
-:- [https://www.youtube.com/watch?v=ft7GxH60RGQ&feature=youtu.be February 12th, 2020]
-:- [https://www.youtube.com/watch?v=ed8rssyhftY&feature=youtu.be January 8th, 2020]
-:- [https://www.youtube.com/watch?v=F0lEyVAts3o&feature=youtu.be December 11th, 2019]
-:- [https://www.youtube.com/watch?v=nJnu_9CLwlI&feature=youtu.be October 9th, 2019]
-:- [https://www.youtube.com/watch?v=QqdV17Cx7cE&feature=youtu.be August 14th, 2019]
-:- [https://www.youtube.com/watch?v=w-cc7FsHu-o&feature=youtu.be June 12th, 2019]
-:- [https://www.youtube.com/watch?v=rBI2wHdITiI&feature=youtu.be May 29th, 2019]
-:- [https://www.youtube.com/watch?v=AAy--OmWfH4&feature=youtu.be May 15th, 2019]
-:- [https://www.youtube.com/watch?v=ceJrU8ktve0&feature=youtu.be April 17th, 2019]
-:- [https://www.youtube.com/watch?v=RQCDiiTzGrA&feature=youtu.be March 20th, 2019]
-:- [https://www.youtube.com/watch?v=84v_ehzQVUk&feature=youtu.be March 6th, 2019]
-:- [https://www.youtube.com/watch?v=H5lQxTwd3FU&feature=youtu.be February 6th, 2019]
-:- [https://www.youtube.com/watch?v=bC6pKM_L9Lw&feature=youtu.be January 23rd, 2019]
-:- [https://www.youtube.com/watch?v=_5xpJ8jKmxc&feature=youtu.be December 19th, 2018]
-:- [https://www.youtube.com/watch?v=I73HHDDUX7o&feature=youtu.be October 17th, 2018]
+{| class="wikitable"
+! Cold Plate calls !! CP Coolant Fluids Workstream calls !!
+|-
+| [https://www.youtube.com/watch?v=h_Xb_bFWTAo May 08, 2024]  || [https://opencompute-org.zoom.us/rec/share/Qn8EczC8AsXULHBdEhjhhzpmRBH34a8qMf_5CE9Fk_aGBLkyk-gXiJz4Bgkfyb-t.xbWDkgRFN5X4nHzO May 06, 2024] ||
+|-
+| [https://www.youtube.com/watch?v=8FdylaEaDrc May 08, 2024]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=z3czECPwAwM Apr 10, 2024]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=KC67uoerPww Mar 13, 2024]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=qfEAMoffAx4 Feb 14, 2024]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=PYByqpb2w4M Jan 14, 2024]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=1b9lxJwPlfE Jan 10, 2024]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=6syABbq_OyA Dec 13, 2023]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=yC3lQByyggE Nov 08, 2023]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=3rKA9FibZ_g Oct 11, 2023]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=Y8pCT_uNHQk January 12th, 2022]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=U5zb1haTw3k December 8th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=Len6Xl4Psts October 13th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=-Z2aReuQoTM August 11th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=t6rnnzrt5TY July 14th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=TEIWUk6GjAg June 9th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=FYdQuwF1ueo May 12th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=MDDfMiJ6okk April 14th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=Xeb7HRuyY38 March 10th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=eiKedbMX_Lo February 10th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=vMRzUo_kVrY January 13th, 2021]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=RZS-DyoiDRo December 9th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=I7BDAysyz9E October 14th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=OKi-g20GpZc September 9th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=bm29uEZba90 August 12th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=6K_hUw0JeQc July 8th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=uJ6T-o6dFhg June 10th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=f25RpTyCnsI April 8th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=w0J4zPGpZ3I March 11th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=ft7GxH60RGQ February 12th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=ed8rssyhftY January 8th, 2020]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=F0lEyVAts3o December 11th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=nJnu_9CLwlI October 9th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=QqdV17Cx7cE August 14th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=w-cc7FsHu-o June 12th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=rBI2wHdITiI May 29th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=AAy--OmWfH4 May 15th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=ceJrU8ktve0 April 17th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=RQCDiiTzGrA March 20th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=84v_ehzQVUk March 6th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=H5lQxTwd3FU February 6th, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=bC6pKM_L9Lw January 23rd, 2019]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=_5xpJ8jKmxc December 19th, 2018]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=I73HHDDUX7o October 17th, 2018]  ||  ||
+|-
+|   ||  ||
+|-
+| ''Kickoff Calls''  ||  ||
+|-
+| [https://www.youtube.com/watch?v=GOu2p_hxYIQ September 19th, 2018]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=rBqseFpSOw4 September 5th, 2018]  ||  ||
+|-
+| [https://www.youtube.com/watch?v=PGGaot_wfPA August 15th, 2018]  ||  ||
+|}
