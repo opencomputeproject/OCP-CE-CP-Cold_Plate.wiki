@@ -6,26 +6,49 @@
 
 :Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
-===Project Leadership===
+
+==Project Leadership==
 ''Rack & Power Project Incubation Committee Representative''
 :- [mailto:steve.mills@ocproject.net Steve Mills] (Meta)
 
 ''Cooling Environments - Project Lead''
 :- [mailto:sean.sivapalan@ocproject.net Sean Sivapalan] (Nvidia), [mailto:john.fernandes@ocproject.net John Fernandes] (Meta), [mailto:Cosimo.pecchioli@ocproject.net Cosimo Pecchioli] (BP/Castrol)
 
-
 ''Cold Plate Sub-project Lead''
 :- [mailto:emily.clark@ocproject.net Emily Clark] (Dell)
 :- [mailto:berhanu.wondimu@ocproject.net Berhanu Wondimu] (Intel)
 
-==Documents==
-
-Cold Plate
+==Cold Plate Important Links==
 :- [https://docs.google.com/document/d/1ruwEiTbovlWIZ_IdQ8Ts6DOQUakurR6wWS5UfiT40Ow/edit?usp=sharing ACS Cold Plate Meeting Notes]
 :- [https://docs.google.com/document/d/109Yspz3Hpukd0t_n1JyXo6Q0DFwxQMJF_RJoeQJ_0kc/edit?usp=sharing ACS Charter]
 :- OCP Presentation Template - please contact [mailto:michael@opencompute.org Michael Schill] for a copy
 
 
+==Active Workstreams==
+''Cold Plate Coolant Liquids Workstream''
+:This Project is open to the public and we welcome all those who would like to be involved.
+
+:Draft documents for community review:
+:- [https://docs.google.com/document/d/1QNblbPaY19jhfTe-yZCGNbGD2QTg_5IN/edit Draft: Guideline for Using Water-Based Transfer Fluid in Single-phase Cold plate-based liquid-cooled racks (July 2024)]
+:- [https://docs.google.com/document/d/1GxkhdsTw_vccAbjkd-USWYrAzlejvhTL/edit Draft: Guidelines For Using Propylene Glycol-Based Heat Transfer Fluids In Single-Phase Cold Plate-Based Liquid Cooled Racks (July 2024)]
+:- [https://docs.google.com/document/d/1Kx56dkvYLOCn-0DjpnAXBvD7qLhAk9hE/edit#heading=h.gjdgxs Draft: Guidelines for Using Dielectric Liquid-Based Transfer Fluids in two-Phase Cold Plate-Based Liquid-Cooled Racks (July 2024)]
+
+''Passive Cold Plate Workstream''
+:This Project is open to the public and contributors are welcome.
+
+:Draft documents for community review:
+:- [https://docs.google.com/document/d/1_3_tKiPDVsVYRVytaIemEAuVisM22dSS/edit#heading=h.75rwpwa2qt80 Draft: GUIDELINES FOR IMPLEMENTING PASSIVE TECHNOLOGY COOLING SYSTEMS USING LOOP HEAT PIPE TECHNOLOGY (June 2024)]
+
+''Blind Mate Liquid Cooling for ORv3 (BMQC)''
+:This Project is closed to the public under CLA. 
+
+:Draft documents for community review:
+:- [https://drive.google.com/file/d/1-3Y_NXb5vt8NCSMQ-Z3kQZOA7se-vEv1/view?usp=drive_link Draft: ORv3 Blind Mate Quick Connector Specification (BMQC) (May 2024)]
+:- [https://drive.google.com/file/d/1JXcNb1c2ugGdREnWVz2edNA9stKWrFLO/view?usp=drive_link Draft: Meta Open Rack Frame V3 Specification (May 2024)]
+:- [https://drive.google.com/file/d/1lLOJ47ATdLz3uN0r3Zmp-eGVnXicCmmI/view?usp=drive_link Draft: ORv3 Blind Mate Manifold Base Specification (May 2024)]
+:- [https://drive.google.com/file/d/16htNd2ePzt_DjBIz16dg21Kfys297l0r/view?usp=drive_link Draft: ORv3 IT Gear Design Guide (May 2024)]
+
+==Accepted Contributions==
 Cold Plate Requirements Workstream
 :- [https://docs.google.com/document/d/1ns7K2xzehqBFzdIJXrLfM18w6vrtjfRDJEPOmvtybqA/edit?usp=sharing Cold Plate Requirements Meeting Minutes]
 :- [https://www.opencompute.org/documents/ocp-acs-liquid-cooling-cold-plate-requirements-pdf ACS Cold Plate Requirements Revision 1]
@@ -33,7 +56,7 @@ Cold Plate Requirements Workstream
 
 
 Fluid Serviceability and Maintenance Workstream
-:- [https://docs.google.com/document/d/1vr44iW7HkXQRhpTVLK-HTECTqvsu2gAECVNeWSlBJE0/edit?usp=sharing Meeting Minutes]
+:- [https://docs.google.com/document/d/1vr44iW7HkXQRhpTVLK-HTECTqvsu2gAECVNeWSlBJE0/edit?usp=sharing Fluid Serviceability and Maintenance Meeting Minutes]
 :- [https://www.opencompute.org/documents/guidelines-for-using-propylene-glycol-based-heat-transfer-fluids-in-single-phase-cold-plate-based-liquid-cooled-racks-final-pdf Guidelines for Using Propylene Glycol-Based Heat Transfer Fluids in Single-Phase Cold Plate-Based Liquid Cooled Racks]
 :- [https://www.opencompute.org/documents/guidelines-for-using-water-based-transfer-fluids-in-single-phase-cold-plate-based-liquid-cooled-racks-final-pdf Guidelines for Using Water-Based Transfer Fluids in Single-Phase Cold Plate-Based Liquid-Cooled Racks]
 
@@ -68,12 +91,11 @@ If you would like to get more involved in the project, please sign-up on the mai
 ==Regular Project Calls==
 
 ===Cold Plate===
-Every second Wednesday of the Month from 11am-12pm ET
+Every second Wednesday of the Month from 8am-9am PT
 
+''Call link''
 
-===Call link===
-
-:- [https://opencompute-org.zoom.us/j/89439077808?pwd=ZGk1aHRJSTJFWXp6OEVlRzkvekI3dz09 Zoom Link to ACS Cold Plate Workstream Calls]
+:- [https://opencompute-org.zoom.us/j/89439077808?pwd=ZGk1aHRJSTJFWXp6OEVlRzkvekI3dz09 Zoom Link to ACS Cold Plate Sub-project Calls]
 :- Meeting ID: 894 3907 7808
 :- Passcode: 273150
 
@@ -91,46 +113,74 @@ Dial by your location
 
 Find your local number: https://opencompute-org.zoom.us/u/kdxl9NR9DE
 
-===Recordings from Past Calls===
+===Cold Plate Coolant Liquids Workstream===
+Every other Monday from 7am-8am PT
+
+''Call link''
+
+:- [https://opencompute-org.zoom.us/j/88153736938?pwd=ZmdrZkZhT09ucCtzZ2dyRnJyUEJMUT09 Zoom Link to Cold Plate Coolant Liquids Workstream Calls]
+:- Meeting ID: 881 5373 6938
+:- Passcode: 767739
+
+One tap mobile
+:- +13092053325,,88153736938# US
+:- +13126266799,,88153736938# US (Chicago)
+
+Dial by your location
+:- +1 312 626 6799 US (Chicago)
+:- +1 929 205 6099 US (New York)
+:- +1 301 715 8592 US (Washington DC)
+:- +1 669 900 6833 US (San Jose)
+:- +1 253 215 8782 US (Tacoma)
+:- +1 346 248 7799 US (Houston)
+
+Find your local number: https://opencompute-org.zoom.us/u/kdedcyUBct
+
+
+==Recordings from Past Calls==
 
 {| class="wikitable"
 ! Cold Plate calls !! CP Coolant Fluids Workstream calls !!
 |-
-| [https://www.youtube.com/watch?v=h_Xb_bFWTAo May 08, 2024]  || [https://www.youtube.com/watch?v=JdE0Fp6r7pU May 06, 2024] ||
+| [https://www.youtube.com/watch?v=xEzjmpqNq08 Aug 14, 2024]  || [https://www.youtube.com/watch?v=349iC-j6_jM Aug 12, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=8FdylaEaDrc May 08, 2024]  || [https://www.youtube.com/watch?v=jjLmPWSRC7g Apr 22, 2024] ||
+| [https://www.youtube.com/watch?v=10hmPx7vYoQ Jul 10, 2024]  || [https://www.youtube.com/watch?v=x8JTB_2jdPE Jul 29, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=z3czECPwAwM Apr 10, 2024]  || [https://www.youtube.com/watch?v=x0_ll-sFr-8 Apr 08, 2024] ||
+| [https://www.youtube.com/watch?v=25J5b86Iqzg Jun 12, 2024]  || [https://www.youtube.com/watch?v=YGSshCaEz9E Jul 15, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=KC67uoerPww Mar 13, 2024]  || [https://www.youtube.com/watch?v=uZwe5wYQf8Q Mar 25, 2024] ||
+| [https://www.youtube.com/watch?v=h_Xb_bFWTAo May 08, 2024]  || [https://www.youtube.com/watch?v=R3ZqvcLOx6w Jul 01, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=qfEAMoffAx4 Feb 14, 2024]  || [https://www.youtube.com/watch?v=BTHNvTPpp3I Mar 11, 2024] ||
+| [https://www.youtube.com/watch?v=z3czECPwAwM Apr 10, 2024]  || [https://www.youtube.com/watch?v=gnGBXN6Y5ZE Jun 17, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=PYByqpb2w4M Jan 14, 2024]  ||  ||
+| [https://www.youtube.com/watch?v=KC67uoerPww Mar 13, 2024]  || [https://www.youtube.com/watch?v=nl-SiqJJE8c May 20, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=1b9lxJwPlfE Jan 10, 2024]  ||  ||
+| [https://www.youtube.com/watch?v=qfEAMoffAx4 Feb 14, 2024]  || [https://www.youtube.com/watch?v=JdE0Fp6r7pU May 06, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=6syABbq_OyA Dec 13, 2023]  ||  ||
+| [https://www.youtube.com/watch?v=PYByqpb2w4M Jan 14, 2024]  || [https://www.youtube.com/watch?v=jjLmPWSRC7g Apr 22, 2024] ||
 |-
-| [https://www.youtube.com/watch?v=yC3lQByyggE Nov 08, 2023]  ||  ||
+| [https://www.youtube.com/watch?v=1b9lxJwPlfE Jan 10, 2024]  || [https://www.youtube.com/watch?v=x0_ll-sFr-8 Apr 08, 2024] ||
+|-
+| [https://www.youtube.com/watch?v=6syABbq_OyA Dec 13, 2023]  || [https://www.youtube.com/watch?v=uZwe5wYQf8Q Mar 25, 2024] ||
+|-
+| [https://www.youtube.com/watch?v=yC3lQByyggE Nov 08, 2023]  || [https://www.youtube.com/watch?v=BTHNvTPpp3I Mar 11, 2024] ||
 |-
 | [https://www.youtube.com/watch?v=3rKA9FibZ_g Oct 11, 2023]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=Y8pCT_uNHQk January 12th, 2022]  ||  ||
+| [https://www.youtube.com/watch?v=Y8pCT_uNHQk Jan 12, 2022]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=U5zb1haTw3k December 8th, 2021]  ||  ||
+| [https://www.youtube.com/watch?v=U5zb1haTw3k Dec 8, 2021]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=Len6Xl4Psts October 13th, 2021]  ||  ||
+| [https://www.youtube.com/watch?v=Len6Xl4Psts Oct 13, 2021]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=-Z2aReuQoTM August 11th, 2021]  ||  ||
+| [https://www.youtube.com/watch?v=-Z2aReuQoTM Aug 11th, 2021]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=t6rnnzrt5TY July 14th, 2021]  ||  ||
+| [https://www.youtube.com/watch?v=t6rnnzrt5TY Jul 14th, 2021]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=TEIWUk6GjAg June 9th, 2021]  ||  ||
+| [https://www.youtube.com/watch?v=TEIWUk6GjAg Jun 9th, 2021]  ||  ||
 |-
 | [https://www.youtube.com/watch?v=FYdQuwF1ueo May 12th, 2021]  ||  ||
 |-
-| [https://www.youtube.com/watch?v=MDDfMiJ6okk April 14th, 2021]  ||  ||
+| [https://www.youtube.com/watch?v=MDDfMiJ6okk Apr 14th, 2021]  ||  ||
 |-
 | [https://www.youtube.com/watch?v=Xeb7HRuyY38 March 10th, 2021]  ||  ||
 |-
@@ -185,6 +235,8 @@ Find your local number: https://opencompute-org.zoom.us/u/kdxl9NR9DE
 | [https://www.youtube.com/watch?v=I73HHDDUX7o October 17th, 2018]  ||  ||
 |-
 |   ||  ||
+|-
+
 |-
 | ''Kickoff Calls''  ||  ||
 |-
