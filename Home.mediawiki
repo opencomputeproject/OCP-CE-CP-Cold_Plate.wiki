@@ -1,3 +1,5 @@
+[[File:OCP-Open-advanced-cooling-solutions-3x-v1-34.png|right]]
+
 ==Welcome==
 
 :Welcome to the OCP '''Cold Plate''' Sub-Project.
@@ -165,11 +167,15 @@ Find your local number: https://opencompute-org.zoom.us/u/kdedcyUBct
 {| class="wikitable"
 ! Cold Plate calls !! CP Coolant Fluids Workstream calls !! UQD/UQDB Spec Rev calls
 |-
-| [https://www.youtube.com/watch?v=aPinpM1cz8s Jan 08, 2025] ||  || 
+| [https://www.youtube.com/watch?v=aPinpM1cz8s Jan 08, 2025] ||  || [https://www.youtube.com/watch?v=kbyXcTSk9hI Jan 09, 2025]
 |-
-| [https://www.youtube.com/watch?v=KGbK6mxZZbs Jan 06, 2025] ||  || 
+| [https://www.youtube.com/watch?v=KGbK6mxZZbs Jan 06, 2025] || [https://www.youtube.com/watch?v=cBCk-IoMaqA Jan 13, 2025] || [https://www.youtube.com/watch?v=OhcVkE6ll54 Jan 02, 2025]
 |-
-| [https://www.youtube.com/watch?v=vMXXVhbW0jk Dec 11, 2024] || [https://drive.google.com/file/d/1sovpS_h6-OqoDaSfhXA-8aMsl01wyIfS/view?usp=sharing Dec 02, 2024] || 
+| || [https://www.youtube.com/watch?v=vT8h83_1DrE Dec 30, 2024] ||
+|-
+| || [https://www.youtube.com/watch?v=o9KCXb-3jQE Dec 16, 2024] || [https://www.youtube.com/watch?v=dQsR5XiBzdQ Dec 19, 2024]
+|-
+| [https://www.youtube.com/watch?v=vMXXVhbW0jk Dec 11, 2024] || [https://www.youtube.com/watch?v=9dIJSObYZ7k Dec 02, 2024] || 
 |-
 | [https://www.youtube.com/watch?v=35EvSHmPPlU Nov 13, 2024] || [https://www.youtube.com/watch?v=H8XwGgeplg8 Nov 18, 2024] || 
 |-
