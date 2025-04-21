@@ -1,4 +1,4 @@
-[[File:OCP-Open-advanced-cooling-solutions-3x-v1-34.png|right]]
+[[https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/08cd9f40894ca2af1e202f9129163f60df6aa754.png|right]]
 
 ==Welcome==
 
@@ -34,6 +34,7 @@
 :- [https://docs.google.com/document/d/1QNblbPaY19jhfTe-yZCGNbGD2QTg_5IN/edit Draft: Guideline for Using Water-Based Transfer Fluid in Single-phase Cold plate-based liquid-cooled racks (July 2024)]
 :- [https://docs.google.com/document/d/1GxkhdsTw_vccAbjkd-USWYrAzlejvhTL/edit Draft: Guidelines For Using Propylene Glycol-Based Heat Transfer Fluids In Single-Phase Cold Plate-Based Liquid Cooled Racks (July 2024)]
 :- [https://docs.google.com/document/d/1Kx56dkvYLOCn-0DjpnAXBvD7qLhAk9hE/edit#heading=h.gjdgxs Draft: Guidelines for Using Dielectric Liquid-Based Transfer Fluids in two-Phase Cold Plate-Based Liquid-Cooled Racks (July 2024)]
+:- [https://docs.google.com/document/d/11evZMt4imWZ3Q4yH-ec2_XkxGB-yC-gr/edit Draft: Guidelines for Pre-Commission Preparation of Technology Cooling System (TCS) Row Manifolds in Liquid Cooled Data Centers -- open for review and comments until 3/14/2025]
 
 ''Passive Cold Plate Workstream''
 :This Project is open to the public and contributors are welcome.
@@ -49,6 +50,12 @@
 :- [https://drive.google.com/file/d/1JXcNb1c2ugGdREnWVz2edNA9stKWrFLO/view?usp=drive_link Draft: Meta Open Rack Frame V3 Specification (May 2024)]
 :- [https://drive.google.com/file/d/1lLOJ47ATdLz3uN0r3Zmp-eGVnXicCmmI/view?usp=drive_link Draft: ORv3 Blind Mate Manifold Base Specification (May 2024)]
 :- [https://drive.google.com/file/d/16htNd2ePzt_DjBIz16dg21Kfys297l0r/view?usp=drive_link Draft: ORv3 IT Gear Design Guide (May 2024)]
+
+''UQD/UQDB Spec v2 Workstream''
+:This Project is open to the public and contributors are welcome.
+:- [https://drive.google.com/drive/folders/1awNSnJgbtyBFiOjTkWzLiS7iZpLSDrTz: UQD/UQDB v2 Spec Google Drive]
+:Draft documents for community review:
+:- [https://docs.google.com/document/d/1ioe9txhHm_6uItROZF0W_3hb7fNKcSdaykl2b-qx8Sw/edit?usp=sharing: Draft: UQD/UQDB v2 Spec]
 
 ==Accepted Contributions==
 Cold Plate Requirements Workstream
@@ -161,127 +168,151 @@ Dial by your location
 
 Find your local number: https://opencompute-org.zoom.us/u/kdedcyUBct
 
+==Call Recordings==
 
-==Recordings from Past Calls==
+===Cold Plate calls===
 
-{| class="wikitable"
-! Cold Plate calls !! CP Coolant Fluids Workstream calls !! UQD/UQDB Spec Rev calls
+{| class="wikitable" style="width: 50%; vertical-align:top; text-align:left;"
 |-
-| [https://www.youtube.com/watch?v=aPinpM1cz8s Jan 08, 2025] ||  || [https://www.youtube.com/watch?v=kbyXcTSk9hI Jan 09, 2025]
+! ''Call Recordings''
 |-
-| [https://www.youtube.com/watch?v=KGbK6mxZZbs Jan 06, 2025] || [https://www.youtube.com/watch?v=cBCk-IoMaqA Jan 13, 2025] || [https://www.youtube.com/watch?v=OhcVkE6ll54 Jan 02, 2025]
+| ''2025''
 |-
-| || [https://www.youtube.com/watch?v=vT8h83_1DrE Dec 30, 2024] ||
+| [https://www.youtube.com/watch?v=UMEKpgBNp_k Apr 09, 2025]
 |-
-| || [https://www.youtube.com/watch?v=o9KCXb-3jQE Dec 16, 2024] || [https://www.youtube.com/watch?v=dQsR5XiBzdQ Dec 19, 2024]
+| [https://www.youtube.com/watch?v=N7py_oYwqdU Mar 12, 2025]
 |-
-| [https://www.youtube.com/watch?v=vMXXVhbW0jk Dec 11, 2024] || [https://www.youtube.com/watch?v=9dIJSObYZ7k Dec 02, 2024] || 
+| [https://www.youtube.com/watch?v=xKRV8VRxQlQ Feb 12, 2025]
 |-
-| [https://www.youtube.com/watch?v=35EvSHmPPlU Nov 13, 2024] || [https://www.youtube.com/watch?v=H8XwGgeplg8 Nov 18, 2024] || 
+| [https://www.youtube.com/watch?v=aPinpM1cz8s Jan 08, 2025]
 |-
-| [https://www.youtube.com/watch?v=7DG5hsx_NDQ Oct 09, 2024] || [https://www.youtube.com/watch?v=_M6YTRx_Q_8 Nov 04, 2024] || 
+| [https://www.youtube.com/watch?v=KGbK6mxZZbs Jan 06, 2025]
 |-
-| [https://www.youtube.com/watch?v=rVVk0o5n3Uw Sept 11, 2024] || [https://www.youtube.com/watch?v=Js_loGWmm1g Oct 21, 2024] || 
+| ''2024''
 |-
-| [https://www.youtube.com/watch?v=xEzjmpqNq08 Aug 14, 2024]  || [https://www.youtube.com/watch?v=YCMtRyV9uS0 Oct 07, 2024] || 
+| [https://www.youtube.com/watch?v=vMXXVhbW0jk Dec 11, 2024]
 |-
-| [https://www.youtube.com/watch?v=10hmPx7vYoQ Jul 10, 2024]  || [https://www.youtube.com/watch?v=iHAJCCnwrVs Sep 23, 2024] || 
+| [https://www.youtube.com/watch?v=35EvSHmPPlU Nov 13, 2024]
 |-
-| [https://www.youtube.com/watch?v=25J5b86Iqzg Jun 12, 2024]  || [https://www.youtube.com/watch?v=j5W02wqM23E Sep 09, 2024] || 
+| [https://www.youtube.com/watch?v=7DG5hsx_NDQ Oct 09, 2024]
 |-
-| [https://www.youtube.com/watch?v=h_Xb_bFWTAo May 08, 2024]  || [https://www.youtube.com/watch?v=jrR91n0gTRs Aug 26, 2024] || 
+| [https://www.youtube.com/watch?v=rVVk0o5n3Uw Sept 11, 2024]
 |-
-| [https://www.youtube.com/watch?v=z3czECPwAwM Apr 10, 2024]  || [https://www.youtube.com/watch?v=349iC-j6_jM Aug 12, 2024] || 
+| [https://www.youtube.com/watch?v=xEzjmpqNq08 Aug 14, 2024]
 |-
-| [https://www.youtube.com/watch?v=KC67uoerPww Mar 13, 2024]  || [https://www.youtube.com/watch?v=x8JTB_2jdPE Jul 29, 2024] || 
+| [https://www.youtube.com/watch?v=10hmPx7vYoQ Jul 10, 2024]
 |-
-| [https://www.youtube.com/watch?v=qfEAMoffAx4 Feb 14, 2024]  || [https://www.youtube.com/watch?v=YGSshCaEz9E Jul 15, 2024] || 
+| [https://www.youtube.com/watch?v=25J5b86Iqzg Jun 12, 2024]
 |-
-| [https://www.youtube.com/watch?v=PYByqpb2w4M Jan 14, 2024]  || [https://www.youtube.com/watch?v=R3ZqvcLOx6w Jul 01, 2024] || 
+| [https://www.youtube.com/watch?v=h_Xb_bFWTAo May 08, 2024]
 |-
-| [https://www.youtube.com/watch?v=1b9lxJwPlfE Jan 10, 2024]  || [https://www.youtube.com/watch?v=gnGBXN6Y5ZE Jun 17, 2024] || 
+| [https://www.youtube.com/watch?v=z3czECPwAwM Apr 10, 2024]
 |-
-| [https://www.youtube.com/watch?v=6syABbq_OyA Dec 13, 2023]  || [https://www.youtube.com/watch?v=nl-SiqJJE8c May 20, 2024] || 
+| [https://www.youtube.com/watch?v=KC67uoerPww Mar 13, 2024]
 |-
-| [https://www.youtube.com/watch?v=yC3lQByyggE Nov 08, 2023]  || [https://www.youtube.com/watch?v=JdE0Fp6r7pU May 06, 2024] || 
+| [https://www.youtube.com/watch?v=qfEAMoffAx4 Feb 14, 2024]
 |-
-| [https://www.youtube.com/watch?v=3rKA9FibZ_g Oct 11, 2023]  || [https://www.youtube.com/watch?v=jjLmPWSRC7g Apr 22, 2024] || 
+| [https://www.youtube.com/watch?v=PYByqpb2w4M Jan 14, 2024]
 |-
-| [https://www.youtube.com/watch?v=Y8pCT_uNHQk Jan 12, 2022]  || [https://www.youtube.com/watch?v=x0_ll-sFr-8 Apr 08, 2024] || 
-|-
-| [https://www.youtube.com/watch?v=U5zb1haTw3k Dec 8, 2021]  || [https://www.youtube.com/watch?v=uZwe5wYQf8Q Mar 25, 2024] || 
-|-
-| [https://www.youtube.com/watch?v=Len6Xl4Psts Oct 13, 2021]  || [https://www.youtube.com/watch?v=BTHNvTPpp3I Mar 11, 2024] || 
-|-
-| [https://www.youtube.com/watch?v=-Z2aReuQoTM Aug 11th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=t6rnnzrt5TY Jul 14th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=TEIWUk6GjAg Jun 9th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=FYdQuwF1ueo May 12th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=MDDfMiJ6okk Apr 14th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=Xeb7HRuyY38 March 10th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=eiKedbMX_Lo February 10th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=vMRzUo_kVrY January 13th, 2021]  || || 
-|-
-| [https://www.youtube.com/watch?v=RZS-DyoiDRo December 9th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=I7BDAysyz9E October 14th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=OKi-g20GpZc September 9th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=bm29uEZba90 August 12th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=6K_hUw0JeQc July 8th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=uJ6T-o6dFhg June 10th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=f25RpTyCnsI April 8th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=w0J4zPGpZ3I March 11th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=ft7GxH60RGQ February 12th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=ed8rssyhftY January 8th, 2020]  || || 
-|-
-| [https://www.youtube.com/watch?v=F0lEyVAts3o December 11th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=nJnu_9CLwlI October 9th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=QqdV17Cx7cE August 14th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=w-cc7FsHu-o June 12th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=rBI2wHdITiI May 29th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=AAy--OmWfH4 May 15th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=ceJrU8ktve0 April 17th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=RQCDiiTzGrA March 20th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=84v_ehzQVUk March 6th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=H5lQxTwd3FU February 6th, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=bC6pKM_L9Lw January 23rd, 2019]  || || 
-|-
-| [https://www.youtube.com/watch?v=_5xpJ8jKmxc December 19th, 2018]  || || 
-|-
-| [https://www.youtube.com/watch?v=I73HHDDUX7o October 17th, 2018]  || || 
-|-
-|
-|-
-| ''Kickoff Calls''  || || 
-|-
-| [https://www.youtube.com/watch?v=GOu2p_hxYIQ September 19th, 2018]  || || 
-|-
-| [https://www.youtube.com/watch?v=rBqseFpSOw4 September 5th, 2018]  || || 
-|-
-| [https://www.youtube.com/watch?v=PGGaot_wfPA August 15th, 2018]  || || 
+| [https://www.youtube.com/watch?v=1b9lxJwPlfE Jan 10, 2024]
 |}
+
+===Coolant Fluids Workstream calls===
+
+{| class="wikitable" style="width: 50%; vertical-align:top; text-align:left;"
+|-
+! ''Call Recordings''
+|-
+| ''2025''
+|-
+| [https://www.youtube.com/watch?v=JjbSier_5Tk Feb 10, 2025]
+|-
+| [https://www.youtube.com/watch?v=yvVe-etF7WA Jan 27, 2025]
+|-
+| [https://www.youtube.com/watch?v=cBCk-IoMaqA Jan 13, 2025]
+|-
+| ''2024''
+|-
+| [https://www.youtube.com/watch?v=vT8h83_1DrE Dec 30, 2024]
+|-
+| [https://www.youtube.com/watch?v=o9KCXb-3jQE Dec 16, 2024]
+|-
+| [https://www.youtube.com/watch?v=9dIJSObYZ7k Dec 02, 2024]
+|-
+| [https://www.youtube.com/watch?v=H8XwGgeplg8 Nov 18, 2024]
+|-
+| [https://www.youtube.com/watch?v=_M6YTRx_Q_8 Nov 04, 2024]
+|-
+| [https://www.youtube.com/watch?v=Js_loGWmm1g Oct 21, 2024]
+|-
+| [https://www.youtube.com/watch?v=YCMtRyV9uS0 Oct 07, 2024]
+|-
+| [https://www.youtube.com/watch?v=iHAJCCnwrVs Sep 23, 2024]
+|-
+| [https://www.youtube.com/watch?v=j5W02wqM23E Sep 09, 2024]
+|-
+| [https://www.youtube.com/watch?v=jrR91n0gTRs Aug 26, 2024]
+|-
+| [https://www.youtube.com/watch?v=349iC-j6_jM Aug 12, 2024]
+|-
+| [https://www.youtube.com/watch?v=x8JTB_2jdPE Jul 29, 2024]
+|-
+| [https://www.youtube.com/watch?v=YGSshCaEz9E Jul 15, 2024]
+|-
+| [https://www.youtube.com/watch?v=R3ZqvcLOx6w Jul 01, 2024]
+|-
+| [https://www.youtube.com/watch?v=gnGBXN6Y5ZE Jun 17, 2024]
+|-
+| [https://www.youtube.com/watch?v=nl-SiqJJE8c May 20, 2024]
+|-
+| [https://www.youtube.com/watch?v=JdE0Fp6r7pU May 06, 2024]
+|-
+| [https://www.youtube.com/watch?v=jjLmPWSRC7g Apr 22, 2024]
+|-
+| [https://www.youtube.com/watch?v=x0_ll-sFr-8 Apr 08, 2024]
+|-
+| [https://www.youtube.com/watch?v=uZwe5wYQf8Q Mar 25, 2024]
+|-
+| [https://www.youtube.com/watch?v=BTHNvTPpp3I Mar 11, 2024]
+|}
+
+===UQD/UQDB Spec v2 Workstream calls===
+
+{| class="wikitable" style="width: 50%; vertical-align:top; text-align:left;"
+|-
+! ''Call Recordings''
+|-
+| ''2025''
+|-
+| [https://drive.google.com/file/d/1aHeOMlzza4UgDUkpeHDCglo0D-7kt7cc/view?usp=drive_link Apr 3, 2025]
+|-
+| [https://drive.google.com/file/d/13F5QrdCGD-AaInQMdsnW2bdDn-3GQRpX/view?usp=drive_link Mar 27, 2025]
+|-
+| [https://drive.google.com/file/d/1T3cJkiV0TZZI0m5N67z8OLUTKLYsyVU_/view?usp=drive_link Mar 13, 2025]
+|-
+| [https://drive.google.com/file/d/10LLlAPv1wkWXIx6tqBJ7yNAdpeX8n_fG/view?usp=drive_link Mar 06, 2025]
+|-
+| [https://drive.google.com/file/d/1u6ggNaSTQZc1omUz9BTn8r4hSYFaefR0/view?usp=drive_link Feb 27, 2025]
+|-
+| [https://drive.google.com/file/d/1XIVpgH6Dx8KvDd5t1JuGd6TY9q6Fhs5x/view?usp=drive_link Feb 13, 2025]
+|-
+| [https://drive.google.com/file/d/19igF_msSP4uyHdMgxlDVl9ktPdNAYIB_/view?usp=drive_link Feb 06, 2025]
+|-
+| [https://drive.google.com/file/d/1TmFyXtFGsV9J2NyxXebO4h701PDofQdP/view?usp=drive_link Jan 30, 2025]
+|-
+| [https://drive.google.com/file/d/1KLh_dD7PE23o8z-_8MpK_dtIM3SImQ7A/view?usp=drive_link Jan 23, 2025]
+|-
+| [https://drive.google.com/file/d/1kRTepN2sfrQGaEhzAmDrDmDui8Jw3HIx/view?usp=drive_link Jan 16, 2025]
+|-
+| [https://www.youtube.com/watch?v=kbyXcTSk9hI Jan 09, 2025]
+|-
+| [https://www.youtube.com/watch?v=OhcVkE6ll54 Jan 02, 2025]
+|-
+| ''2024''
+|-
+| [https://www.youtube.com/watch?v=dQsR5XiBzdQ Dec 19, 2024]
+|}
+
+==Archived Calls==
+
+Links to archived calls can be found [https://drive.google.com/drive/folders/12hQxVu2vSaWFOq2ULDsiQ0OIrgglC91v?usp=sharing here].
