@@ -42,6 +42,8 @@
 | BMQC (CLA) || Glenn Charest (Meta), Vijay Mohan (Meta) || ORv3 Blind Mate Quick Connector (BMQC) specification development. Currently testing to optimize hose lengths, routing, and hose guides for EPDM. || ||
 |-
 | PBMC (CLA) || Glenn Charest (Meta), Vijay Mohan (Meta), John Fernandes (Meta) || ORv3 Pivoting Blind Mate Coupling (PBMC). The goal is to develop a multi-sourced interoperable blind mate valve solution to support the higher flow rates needed for higher power systems. ||  || [https://drive.google.com/file/d/10F6FjeP9bjzNom-8AnIMiHpuXToYo7SY/view?usp=sharing PBMC Overview 3/12/25]
+|-
+| Fluid Velocity || Cosimo Pecchioli (bp), Cheng Chen (Meta), Harsha Bojja (Microsoft) || The goal is to perform an erosion test for higher fluid velocities. ||  [https://drive.google.com/drive/folders/1pCWZ-7Wa9vmSA_TvdXSS__j1Bz7j8zN7 Google Drive] ||
 |}
 
 ==Accepted Contributions==
@@ -135,7 +137,7 @@ Dial by your location
 
 Find your local number: https://opencompute-org.zoom.us/u/kdedcyUBct
 
-===UQD V2 Workstream===
+===UQD/UQDB Spec v2 Workstream===
 Every Thursday from 8am-9am PT
 
 ''Call link''
@@ -167,6 +169,7 @@ Find your local number: https://opencompute-org.zoom.us/u/kdedcyUBct
 ! ''Call Recordings''
 |-
 | ''2025''
+* [https://www.youtube.com/watch?v=5oZEMGOCQho May 14, 2025]
 * [https://www.youtube.com/watch?v=UMEKpgBNp_k Apr 09, 2025]
 * [https://www.youtube.com/watch?v=N7py_oYwqdU Mar 12, 2025 - Part 1]
 * [https://www.youtube.com/watch?v=DVb2pJ1syTQ Mar 12, 2025 - Part 2]
@@ -232,6 +235,7 @@ Find your local number: https://opencompute-org.zoom.us/u/kdedcyUBct
 ! ''Call Recordings''
 |-
 | ''2025''
+* [https://drive.google.com/file/d/1YP4SpYoQhAaqlP_Jzq1nAHVZ010Bv_Yq/view?usp=drive_link May 15, 2025]
 * [https://drive.google.com/file/d/1aHeOMlzza4UgDUkpeHDCglo0D-7kt7cc/view?usp=drive_link Apr 3, 2025]
 * [https://drive.google.com/file/d/13F5QrdCGD-AaInQMdsnW2bdDn-3GQRpX/view?usp=drive_link Mar 27, 2025]
 * [https://drive.google.com/file/d/1T3cJkiV0TZZI0m5N67z8OLUTKLYsyVU_/view?usp=drive_link Mar 13, 2025]
